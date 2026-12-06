@@ -30,5 +30,5 @@ jobs:
         with:
           app-name: 'blue-greenwebapp'
           slot-name: 'staging'
-          package: .
+          package: './green'
           
