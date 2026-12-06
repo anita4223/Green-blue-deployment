@@ -18,6 +18,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Login to Azure
+        uses: azure/login@v2
+        with:
+          client-id: "df4dcd1c-d962-41c9-951c-c9af933ef03d"
+          tenant-id: "3eb8c872-104a-4c36-a0ea-b44a5b51f234"
+          subscription-id: "f9a31605-6cb3-47e8-80cc-f598cae7ba9f"
+
       - name: Deploy static HTML
         uses: azure/webapps-deploy@v3
         with:
